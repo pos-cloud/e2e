@@ -5,6 +5,8 @@ import { testing } from './src/config';
 const browser = {
   ...devices['Desktop Chrome'],
   baseURL: testing.webURL,
+  /** Como el navegador de un cliente. El runner está en UTC y las fechas se graban a medianoche del navegador. */
+  timezoneId: 'America/Argentina/Buenos_Aires',
   trace: 'retain-on-failure' as const,
   screenshot: 'only-on-failure' as const,
   video: 'on' as const,
