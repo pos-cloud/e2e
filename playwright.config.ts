@@ -42,6 +42,8 @@ export default defineConfig({
     circuito('02-abrir-caja', '02-abrir-caja.spec.ts', '01-inventario'),
     circuito('03-venta', '03-venta-tres-scans.spec.ts', '02-abrir-caja'),
     circuito('04-venta-descuento', '04-venta-descuento.spec.ts', '03-venta'),
-    circuito('05-cerrar-caja', '05-cerrar-caja.spec.ts', '04-venta-descuento'),
+    circuito('05-pagos-cheques', '05-pagos-cheques.spec.ts', '04-venta-descuento'),
+    circuito('06-cuotas', '06-cuotas.spec.ts', '05-pagos-cheques'),
+    circuito('07-cerrar-caja', '07-cerrar-caja.spec.ts', '06-cuotas'),
   ],
 });
