@@ -1,5 +1,5 @@
 ---
-description: Alcance del pod POS Cloud, roles y entrega en e2e.
+description: Alcance del pod POS Cloud y entrega en e2e.
 alwaysApply: true
 ---
 
@@ -23,6 +23,4 @@ En `e2e` **no se abre pull request**. Los testers y agentes que tocan este repo 
 
 No hagas merge de otros repos ni pushees a `main` fuera de `e2e`.
 
-Delegá en los subagentes de `.cursor/agents/` de este repo. Si el rol no está definido acá, el cambio pertenece a otro repo.
-
-Si el cambio se nota en el sistema que usa el cliente, el rol `documentador` de `docs` actualiza la guía. Ese rol no toca el código de producto.
+Si el cambio se nota en el sistema que usa el cliente, actualizá también la guía en `docs`.
